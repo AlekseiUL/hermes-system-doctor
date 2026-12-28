@@ -22,7 +22,7 @@ classifiers = [
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
 ]
-dependencies = ["PyYAML>=6.0"]
+dependencies = ["PyYAML>=6.0.5"]
 
 [project.urls]
 Homepage = "https://github.com/AlekseiUL/hermes-system-doctor"
